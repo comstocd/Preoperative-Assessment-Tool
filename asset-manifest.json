@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Preoperative-Assessment-Tool/static/css/main.e6c13ad2.css",
+    "main.js": "/Preoperative-Assessment-Tool/static/js/main.7176b4b0.js",
+    "static/js/453.29a222d4.chunk.js": "/Preoperative-Assessment-Tool/static/js/453.29a222d4.chunk.js",
+    "index.html": "/Preoperative-Assessment-Tool/index.html",
+    "main.e6c13ad2.css.map": "/Preoperative-Assessment-Tool/static/css/main.e6c13ad2.css.map",
+    "main.7176b4b0.js.map": "/Preoperative-Assessment-Tool/static/js/main.7176b4b0.js.map",
+    "453.29a222d4.chunk.js.map": "/Preoperative-Assessment-Tool/static/js/453.29a222d4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7176b4b0.js"
+  ]
+}
